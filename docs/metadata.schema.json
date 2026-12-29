@@ -1,0 +1,95 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Family Archive version 007 portable metadata record",
+  "type": "object",
+  "required": [
+    "$schema",
+    "schema_version",
+    "content",
+    "privacy",
+    "corrections",
+    "copies",
+    "observations",
+    "history",
+    "associations",
+    "health",
+    "locations",
+    "filesystem_metadata"
+  ],
+  "properties": {
+    "$schema": {
+      "const": "metadata.schema.json"
+    },
+    "schema_version": {
+      "const": 7
+    },
+    "content": {
+      "type": "object",
+      "required": [
+        "hash",
+        "size"
+      ],
+      "properties": {
+        "hash": {
+          "type": "string",
+          "pattern": "^[0-9a-f]{64}$"
+        },
+        "size": {
+          "type": "integer",
+          "minimum": 0
+        }
+      }
+    },
+    "privacy": {
+      "type": "string"
+    },
+    "corrections": {
+      "type": "array",
+      "items": {
+        "type": "object"
+      }
+    },
+    "copies": {
+      "type": "array",
+      "items": {
+        "type": "object"
+      }
+    },
+    "observations": {
+      "type": "array",
+      "items": {
+        "type": "object"
+      }
+    },
+    "history": {
+      "type": "array",
+      "items": {
+        "type": "object"
+      }
+    },
+    "associations": {
+      "type": "array",
+      "items": {
+        "type": "object"
+      }
+    },
+    "health": {
+      "type": "array",
+      "items": {
+        "type": "object"
+      }
+    },
+    "locations": {
+      "type": "array",
+      "items": {
+        "type": "object"
+      }
+    },
+    "filesystem_metadata": {
+      "type": "array",
+      "items": {
+        "type": "object"
+      }
+    }
+  }
+}

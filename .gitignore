@@ -1,0 +1,27 @@
+/target
+/.archive-state
+
+/.family-archive-artifacts
+/managed-run-logs
+/kept-*
+
+# Local planning data, validation captures, and compiled benchmark
+/.grill/
+/docs/validation/
+/storage1-backup-plan/
+/backup-drive-bench
+/.household-media-indexer-state/
+
+# Generated Python files and private development records
+__pycache__/
+*.py[cod]
+/SUMMARY.md
+/docs/IMPLEMENTATION-V012.md
+/docs/IMPLEMENTATION-V015.md
+/docs/IMPLEMENTATION-V016.md
+/docs/RUNTIME-PROFILE-2026-10-14.md
+/docs/SPEC-V014-REV1.md
+/docs/SPEC-V015.md
+/docs/SPEC-V016-REV1.md
+/docs/TRANSFER-OPTIMIZATION-2026-12.md
+/docs/VALIDATION-2026-10-14.md

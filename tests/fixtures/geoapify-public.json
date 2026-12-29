@@ -1,0 +1,79 @@
+{
+  "retrieved": "2026-10-13",
+  "provider": "Geoapify",
+  "attribution": "Powered by Geoapify; \u00a9 OpenStreetMap contributors, Open Database License; https://www.openstreetmap.org/copyright",
+  "samples": [
+    {
+      "sample": "island",
+      "latitude": 49.53,
+      "longitude": -124.68,
+      "expected_label": "Area A (Baynes Sound), British Columbia, Canada",
+      "response": {
+        "results": [
+          {
+            "city": "Area A (Baynes Sound)",
+            "country": "Canada",
+            "country_code": "ca",
+            "datasource": {
+              "attribution": "\u00a9 OpenStreetMap contributors",
+              "license": "Open Database License",
+              "sourcename": "openstreetmap",
+              "url": "https://www.openstreetmap.org/copyright"
+            },
+            "place_id": "516645798bac335fc0598159a148f7c44840f00101f901db01720000000000c0020892031541726561204120284261796e657320536f756e6429",
+            "result_type": "city",
+            "state": "British Columbia"
+          }
+        ]
+      }
+    },
+    {
+      "sample": "rural",
+      "latitude": 46.868,
+      "longitude": -122.267,
+      "expected_label": "Eatonville, Washington, United States",
+      "response": {
+        "results": [
+          {
+            "city": "Eatonville",
+            "country": "United States",
+            "country_code": "us",
+            "datasource": {
+              "attribution": "\u00a9 OpenStreetMap contributors",
+              "license": "Open Database License",
+              "sourcename": "openstreetmap",
+              "url": "https://www.openstreetmap.org/copyright"
+            },
+            "place_id": "518dec4acb48915ec0598f5951de226f4740f00101f90171a0030000000000c0020892030a4561746f6e76696c6c65",
+            "result_type": "city",
+            "state": "Washington"
+          }
+        ]
+      }
+    },
+    {
+      "sample": "urban",
+      "latitude": 48.85837,
+      "longitude": 2.294481,
+      "expected_label": "Paris, Ile-de-France, France",
+      "response": {
+        "results": [
+          {
+            "city": "Paris",
+            "country": "France",
+            "country_code": "fr",
+            "datasource": {
+              "attribution": "\u00a9 OpenStreetMap contributors",
+              "license": "Open Database License",
+              "sourcename": "openstreetmap",
+              "url": "https://www.openstreetmap.org/copyright"
+            },
+            "place_id": "517808e3a7718f024059852f0219f06d4840f00101f901141d000000000000c002059203055061726973",
+            "result_type": "suburb",
+            "state": "Ile-de-France"
+          }
+        ]
+      }
+    }
+  ]
+}
