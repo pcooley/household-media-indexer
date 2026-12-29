@@ -1,7 +1,7 @@
 # Household Media Indexer specification
 Version: 017 — managed compression and disk-space budgets
 Updated: 2026-11-02
-Status: Reviewed build specification. V017 requirements are not claims of completed implementation. Current package version is 0.13.0.
+Status: Reviewed build specification. V017 requirements are not claims of completed implementation. Current package version is 0.13.1.
 Supersedes: Version 016 revision 1, archived in docs/SPEC-V016-REV1.md. Retains ranked date selection, preservation guarantees and performance safeguards. V017 adds storage management for explicitly managed artifacts.
 
 ## Review clarification — 2026-10-13
